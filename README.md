@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 13 | 2 | 0 |
+| 16 | 13 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 14 |
+| 2 days | 5 days | 15 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-14 | 2 |
 | 2026-11-16 | 1 |
 | 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
@@ -29,21 +28,22 @@
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 67% |
-| Sorting | 5 | 33% |
-| Hash Table | 4 | 27% |
-| Math | 4 | 27% |
-| Binary Search | 3 | 20% |
-| String | 3 | 20% |
-| Two Pointers | 3 | 20% |
+| Array | 10 | 63% |
+| Sorting | 5 | 31% |
+| Hash Table | 4 | 25% |
+| Math | 4 | 25% |
+| String | 4 | 25% |
+| Binary Search | 3 | 19% |
+| Two Pointers | 3 | 19% |
 | Linked List | 2 | 13% |
-| Bit Manipulation | 1 | 7% |
-| Greedy | 1 | 7% |
+| Bit Manipulation | 1 | 6% |
+| Greedy | 1 | 6% |
 
 ## Topics
 
@@ -58,6 +58,6 @@
 | [Math](Topics/math/) | 4 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sorting](Topics/sorting/) | 5 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 4 |
 | [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->

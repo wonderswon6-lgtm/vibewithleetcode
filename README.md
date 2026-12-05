@@ -5,16 +5,17 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 13 | 5 | 0 |
+| 17 | 13 | 4 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 17 |
+| 1 days | 5 days | 16 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
@@ -28,22 +29,21 @@
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 1 |
-| 2026-12-05 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 56% |
-| String | 6 | 33% |
-| Hash Table | 5 | 28% |
-| Sorting | 5 | 28% |
-| Math | 4 | 22% |
-| Two Pointers | 4 | 22% |
-| Binary Search | 3 | 17% |
-| Linked List | 2 | 11% |
+| Array | 10 | 59% |
+| Hash Table | 5 | 29% |
+| Sorting | 5 | 29% |
+| String | 5 | 29% |
+| Math | 4 | 24% |
+| Binary Search | 3 | 18% |
+| Two Pointers | 3 | 18% |
+| Linked List | 2 | 12% |
 | Bit Manipulation | 1 | 6% |
-| Dynamic Programming | 1 | 6% |
+| Greedy | 1 | 6% |
 
 ## Topics
 

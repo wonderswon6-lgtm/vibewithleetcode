@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T01:07:37.471Z",
+  "updatedAt": "2026-12-11T01:08:31.627Z",
   "problems": [
     {
       "frontendId": "2",
@@ -83,7 +83,7 @@
           "filename": "0012-integer-to-roman.cpp",
           "path": "0012-integer-to-roman/0012-integer-to-roman.cpp",
           "sha": "0132be454b92988618a128528e7dfe8d97511997",
-          "lastSyncedAt": "2026-12-11T01:07:37.471Z"
+          "lastSyncedAt": "2026-12-11T01:08:31.627Z"
         }
       ]
     },

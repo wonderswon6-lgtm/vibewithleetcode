@@ -5,17 +5,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 19 | 13 | 6 | 0 |
+| 20 | 13 | 7 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 18 |
+| 1 days | 5 days | 19 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
@@ -29,20 +28,21 @@
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-08 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 53% |
-| String | 6 | 32% |
-| Hash Table | 5 | 26% |
-| Math | 5 | 26% |
-| Sorting | 5 | 26% |
-| Two Pointers | 4 | 21% |
-| Binary Search | 3 | 16% |
-| Linked List | 3 | 16% |
-| Recursion | 2 | 11% |
+| Array | 10 | 50% |
+| String | 7 | 35% |
+| Hash Table | 6 | 30% |
+| Math | 6 | 30% |
+| Sorting | 5 | 25% |
+| Two Pointers | 4 | 20% |
+| Binary Search | 3 | 15% |
+| Linked List | 3 | 15% |
+| Recursion | 2 | 10% |
 | Bit Manipulation | 1 | 5% |
 
 ## Topics
@@ -54,13 +54,13 @@
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 5 |
-| [String](Topics/string/) | 6 |
+| [String](Topics/string/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->

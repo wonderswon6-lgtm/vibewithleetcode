@@ -5,16 +5,17 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 21 | 13 | 8 | 0 |
+| 20 | 13 | 7 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 20 |
+| 1 days | 5 days | 19 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-25 | 1 |
@@ -28,22 +29,21 @@
 | 2026-12-05 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
-| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 48% |
-| Math | 7 | 33% |
-| String | 7 | 33% |
-| Hash Table | 6 | 29% |
-| Sorting | 5 | 24% |
-| Two Pointers | 4 | 19% |
-| Binary Search | 3 | 14% |
-| Linked List | 3 | 14% |
-| Dynamic Programming | 2 | 10% |
+| Array | 10 | 50% |
+| String | 7 | 35% |
+| Hash Table | 6 | 30% |
+| Math | 6 | 30% |
+| Sorting | 5 | 25% |
+| Two Pointers | 4 | 20% |
+| Binary Search | 3 | 15% |
+| Linked List | 3 | 15% |
 | Recursion | 2 | 10% |
+| Bit Manipulation | 1 | 5% |
 
 ## Topics
 

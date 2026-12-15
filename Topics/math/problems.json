@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T01:08:31.627Z",
+  "updatedAt": "2026-12-15T00:49:17.754Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.cpp",
           "sha": "fd04359babb2e60f85d419ffeafe9cca976fc4ee",
           "lastSyncedAt": "2026-11-25T17:24:50.057Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "96",
+      "title": "Unique Binary Search Trees",
+      "slug": "unique-binary-search-trees",
+      "problemName": "0096-unique-binary-search-trees",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees/",
+      "folderPath": "0096-unique-binary-search-trees/",
+      "readmePath": "0096-unique-binary-search-trees/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0096-unique-binary-search-trees.cpp",
+          "path": "0096-unique-binary-search-trees/0096-unique-binary-search-trees.cpp",
+          "sha": "ce6ae2df05dc7618540d5d2793b5469fce412857",
+          "lastSyncedAt": "2026-12-15T00:49:17.754Z"
         }
       ]
     },

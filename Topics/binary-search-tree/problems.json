@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-15T00:49:17.754Z",
+  "updatedAt": "2026-12-15T00:49:40.014Z",
   "problems": [
     {
       "frontendId": "96",
@@ -23,7 +23,7 @@
           "filename": "0096-unique-binary-search-trees.cpp",
           "path": "0096-unique-binary-search-trees/0096-unique-binary-search-trees.cpp",
           "sha": "ce6ae2df05dc7618540d5d2793b5469fce412857",
-          "lastSyncedAt": "2026-12-15T00:49:17.754Z"
+          "lastSyncedAt": "2026-12-15T00:49:40.014Z"
         }
       ]
     }
